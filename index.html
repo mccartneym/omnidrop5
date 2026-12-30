@@ -4,13 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OmniDrop 5</title>
+<link rel="canonical" href="https://omnidrop5.com/">
 <meta name="description" content="OmniDrop 5, the drop-in five-in-a-row game for Android.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&display=swap">
 <style>
   :root { --felt: #1f5a3c; --felt-deep: #17432d; --wood: #b98a52; --text: #fbf7ec; --soft: #d6e4da; --yellow: #f2c230; --red: #d8402f; }
-  html, body { height: 100%; }
+  html { height: 100%; }
   body {
-    margin: 0; display: grid; place-items: center; text-align: center;
+    margin: 0; min-height: 100%; display: grid; place-items: center; text-align: center;
     background: radial-gradient(120% 140% at 20% 0%, var(--felt) 0%, var(--felt-deep) 100%);
     border-top: 6px solid var(--wood); box-sizing: border-box;
     color: var(--text); font-family: "Nunito Sans", system-ui, sans-serif; font-size: 18px; line-height: 1.6;
@@ -24,6 +25,9 @@
   p { margin: 0; color: var(--soft); }
   a { color: var(--yellow); font-weight: 700; text-underline-offset: 3px; }
   a:focus-visible { outline: 2px solid var(--yellow); outline-offset: 3px; border-radius: 2px; }
+  nav { margin-top: 1rem; font-size: 16px; }
+  h2 { font-size: 1rem; margin: 0; }
+  nav ul { list-style: none; margin: 0; padding: 0; color: var(--soft); }
 </style>
 </head>
 <body>
@@ -33,6 +37,13 @@
   <p>Drop pieces in from any side of the board to make five in a row. A game for Android.</p>
   <p><a href="privacy-policy.html">Privacy policy</a> · <a href="terms.html">Terms of service</a></p>
   <p>Contact: omnidropgame@gmail.com</p>
+  <nav aria-labelledby="more">
+      <h2 id="more">Also from the same developer</h2>
+      <ul>
+        <li><a href="https://hourlyweatherwatch.com">Hourly Weather Watch</a>, a watch face that shows when it will rain</li>
+        <li><a href="https://windsportswatch.com">Wind Sports Watch</a>, a wind forecast watch face for your sport</li>
+      </ul>
+  </nav>
 </main>
 </body>
 </html>
